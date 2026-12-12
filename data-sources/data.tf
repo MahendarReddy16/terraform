@@ -1,3 +1,5 @@
+# To query data dynamically we use data sources
+
 data "aws_ami" "devopspractice" {
     most_recent  = true
     owners = ["973714476881"]

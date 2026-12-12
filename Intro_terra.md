@@ -85,3 +85,23 @@ Terraform Resources: What we create is called as Resources.
 
 keep .gitignore always
 
+
+## Terraform Topics covered ##
+1. Terraform Intro, IaC advantages 
+2. Provider.tf file
+3. resources, data
+4. Variables
+5. data types
+6. conditions
+7. loops[ for_each, count {count.index} ]
+8. functions
+9. outputs  --> used to see the outputs of the cloud.
+10. locals --> used to store the expressions
+11. data sources
+12. state, remote state, s3 bucket, dynamo db
+13. locking 
+14. tfvars, terraform.tfstate file
+15. Dynamic --> means itterative
+16. Provisioners [locals, remote]
+17. Destory Time Provisioners --> they run before the resource is destoryed.
+18. Module development

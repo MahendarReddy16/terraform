@@ -1,0 +1,12 @@
+### Project Requriments 
+1. create 3 ec2 instances
+
+2. instance types will
+forntend --> t3.micro
+backend --> t3.micro
+database --> t3.small
+
+3. create 3 route53 records for domain name configuration
+forntend --> devsecoops.online  --> public ip
+backend --> backend.devsecoops.online --> private ip
+database --> database.devsecoops.online --> private ip

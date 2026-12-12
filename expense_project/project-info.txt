@@ -1,0 +1,7 @@
+### Project Requriments 
+1. create 3 ec2 instances
+
+2. create 3 route53 records for domain name configuration
+forntend --> devsecoops.online  --> public ip
+backend --> backend.devsecoops.online --> private ip
+database --> database.devsecoops.online --> private ip

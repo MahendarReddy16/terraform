@@ -1,3 +1,10 @@
+# Variable preferences in terraform
+# 1. Command line
+# 2. terraform tfvars --> $ terraform plan  -var="instance_type=t3.large" 
+# 3. Environment variables --> $ export TF_VAR_instance_type=t3.xlarge
+# 4. default (in variables) --> In variable.tf file
+# 5. Prompt --> asks during execution
+
 variable "ami_id" {
   type        = string
   default     = "ami-0eec78ea4cbaaf5bd"
@@ -6,7 +13,7 @@ variable "ami_id" {
 
 variable "instance_type" {
     type = string
-    default = "t3.micro"
+    # default = "t3.micro"
     description = "Instance used is t3.micro"
 }
 

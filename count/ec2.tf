@@ -1,5 +1,6 @@
-resource "aws_instance" "backend" {
+resource "aws_instance" "loops_count" {
   count = length(var.instance_names)
+  # count = 4
   ami           = "ami-0eec78ea4cbaaf5bd"
   instance_type = "t3.micro"
   vpc_security_group_ids = [aws_security_group.allow_ssh_terraform.id]
@@ -16,7 +17,7 @@ resource "aws_instance" "backend" {
 }
 
 resource "aws_security_group" "allow_ssh_terraform" {
-  name        = "allow_sshd"
+  name        = "allow_sshhd"
   description = "Allow ssh port number 22 for ssh access"
 
 

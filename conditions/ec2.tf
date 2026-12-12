@@ -4,7 +4,7 @@ resource "aws_instance" "terraform" {
   vpc_security_group_ids = [aws_security_group.allow_ssh_terraform.id]
 
   tags = {
-    Name = "terraform"
+    Name = "terraform_conditions"
   }
 }
 
@@ -32,7 +32,7 @@ resource "aws_security_group" "allow_ssh_terraform" {
   }
 
   tags = {
-    Name = "allow-sshh"
+    Name = "allow-sshh-condtions"
   }
 }
 
